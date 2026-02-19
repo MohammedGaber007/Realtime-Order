@@ -1,0 +1,15 @@
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\bin\Release\net9.0\OrderTracking.Application.deps.json
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\bin\Release\net9.0\OrderTracking.Application.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\bin\Release\net9.0\OrderTracking.Application.pdb
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\bin\Release\net9.0\OrderTracking.Domain.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\bin\Release\net9.0\OrderTracking.Domain.pdb
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.csproj.AssemblyReference.cache
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.AssemblyInfoInputs.cache
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.AssemblyInfo.cs
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTra.82AC752A.Up2Date
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\refint\OrderTracking.Application.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\OrderTracking.Application.pdb
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Application\obj\Release\net9.0\ref\OrderTracking.Application.dll

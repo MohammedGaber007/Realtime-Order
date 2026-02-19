@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "grgnBzCXqq0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mohamed Jaber\\Desktop\\orderCustomerTask\\backend\\OrderTracking.Application\\OrderTracking.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohamed Jaber\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.13\\microsoft.extensions.dependencyinjection.9.0.13.nupkg.sha512",
+    "C:\\Users\\Mohamed Jaber\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.13\\microsoft.extensions.dependencyinjection.abstractions.9.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

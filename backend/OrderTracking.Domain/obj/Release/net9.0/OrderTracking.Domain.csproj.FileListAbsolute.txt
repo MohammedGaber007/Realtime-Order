@@ -1,0 +1,11 @@
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\bin\Release\net9.0\OrderTracking.Domain.deps.json
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\bin\Release\net9.0\OrderTracking.Domain.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\bin\Release\net9.0\OrderTracking.Domain.pdb
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.AssemblyInfoInputs.cache
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.AssemblyInfo.cs
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\refint\OrderTracking.Domain.dll
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\OrderTracking.Domain.pdb
+C:\Users\Mohamed Jaber\Desktop\orderCustomerTask\backend\OrderTracking.Domain\obj\Release\net9.0\ref\OrderTracking.Domain.dll
